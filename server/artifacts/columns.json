@@ -1,0 +1,11 @@
+{
+  "data_columns": [
+    "Gender",
+    "Age",
+    "Height",
+    "Weight",
+    "Duration",
+    "Heart_Rate",
+    "Body_Temp"
+  ]
+}
